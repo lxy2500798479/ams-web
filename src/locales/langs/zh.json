@@ -315,6 +315,16 @@
       "document": "官方文档",
       "liteVersion": "精简版本",
       "oldVersion": "v2.6.1 版本"
+    },
+    "ams": {
+      "title": "资产管理",
+      "assetList": "资产列表",
+      "procurement": "采购管理",
+      "warehousing": "到货入库",
+      "operations": "资产运营",
+      "repairs": "维修管理",
+      "inventory": "盘点管理",
+      "scrap": "报废处置"
     }
   },
   "table": {

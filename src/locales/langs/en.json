@@ -315,6 +315,16 @@
       "document": "Document",
       "liteVersion": "Lite Version",
       "oldVersion": "v2.6.1 Version"
+    },
+    "ams": {
+      "title": "Asset Management",
+      "assetList": "Asset List",
+      "procurement": "Procurement",
+      "warehousing": "Warehousing",
+      "operations": "Operations",
+      "repairs": "Repairs",
+      "inventory": "Inventory",
+      "scrap": "Scrap"
     }
   },
   "table": {
